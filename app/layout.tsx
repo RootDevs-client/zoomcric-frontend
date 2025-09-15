@@ -1,19 +1,20 @@
-import type React from "react"
-import type { Metadata } from "next"
-import { GeistSans } from "geist/font/sans"
-import { GeistMono } from "geist/font/mono"
-import "./globals.css"
+import type React from "react";
+import type { Metadata } from "next";
+import { GeistSans } from "geist/font/sans";
+import { GeistMono } from "geist/font/mono";
+import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Redirecting...",
-  description: "You are being redirected to your destination",
-  generator: "v0.app",
-}
+  title: "ZoomCric - Live Cricket Scores, News, and Updates",
+  description:
+    "Stay updated with live cricket scores, news, and match updates on ZoomCric.",
+  generator: "Next.js",
+};
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode
+  children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
@@ -28,5 +29,5 @@ html {
       </head>
       <body>{children}</body>
     </html>
-  )
+  );
 }
